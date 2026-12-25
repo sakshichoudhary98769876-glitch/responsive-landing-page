@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #ceeeef;
+    color: #1b1c1c;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #f6f3f5;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #8b4b2b;
+    font-size: 25px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #35251e;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #b46b3c;
+}
+
+.nav-btn, .main-btn {
+    background: #8b4b2b;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 70px 8%;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin: 18px 0;
+}
+
+.hero-content p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+    color: #66564c;
+}
+
+.tagline {
+    color: #a45c36;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* About */
+.about {
+    text-align: center;
+    padding: 65px 15%;
+    background: #f3e7d9;
+}
+
+.about h2, .features h2, .pricing h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.8;
+    color: #66564c;
+}
+
+/* Features */
+.features, .pricing {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.feature-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.feature-card span {
+    font-size: 42px;
+}
+
+.feature-card h3 {
+    margin: 15px 0;
+}
+
+.feature-card p {
+    color: #75675e;
+    line-height: 1.6;
+}
+
+/* Pricing */
+.pricing {
+    background: #f3e7d9;
+}
+
+.price-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.price-card {
+    background: white;
+    padding: 35px 20px;
+    border-radius: 15px;
+}
+
+.price-card h2 {
+    color: #a45c36;
+    margin: 20px 0;
+}
+
+.price-card p {
+    color: #75675e;
+    margin-bottom: 20px;
+}
+
+.price-card button {
+    background: #8b4b2b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.popular {
+    border: 2px solid #a45c36;
+    transform: translateY(-8px);
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact h2 {
+    margin-bottom: 15px;
+}
+
+.contact p {
+    margin-bottom: 15px;
+}
+
+.contact a {
+    color: #8b4b2b;
+}
+
+/* Footer */
+footer {
+    background: #35251e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+
+/* Keyboard Focus */
+a:focus-visible, button:focus-visible {
+    outline: 3px solid #d18a50;
+    outline-offset: 4px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 45px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .feature-container,
+    .price-container {
+        grid-template-columns: 1fr;
+    }
+
+    .popular {
+        transform: none;
+    }
+}
+
+@media (max-width: 400px) {
+    .nav-links {
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .about {
+        padding: 45px 8%;
+    }
+}
